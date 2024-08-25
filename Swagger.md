@@ -1,1 +1,0 @@
-https://api.soodgarak.shop/swagger
